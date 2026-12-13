@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Login | Smart Campus</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page"><a class="brand auth-brand" href="index.html">Smart<span>Campus</span></a>
+<main class="auth-card"><p class="eyebrow">WELCOME BACK</p><h1>Sign in</h1><p class="muted">Choose your account type to continue.</p>
+<form id="loginForm">
+<label>Login as<select id="role" required><option value="">Select role</option><option value="admin">Admin</option><option value="faculty">Faculty / HOD</option><option value="student">Student</option></select></label>
+<label id="identifierLabel">Login ID<input id="identifier" required placeholder="Select your role first"></label>
+<label>Password<input type="password" id="password" required placeholder="Your password"></label>
+<button class="button full" type="submit">Login to dashboard</button><p id="message" class="form-message" aria-live="polite"></p></form>
+<p class="muted center">New student or staff? <a href="register.html">Register here</a></p>
+<p class="muted center">Need another admin account? <a href="register.html#admin">Request admin access</a></p>
+</main><script src="js/config.js"></script><script src="js/auth.js"></script></body></html>

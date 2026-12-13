@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Register | Smart Campus</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page"><a class="brand auth-brand" href="index.html">Smart<span>Campus</span></a>
+<main class="auth-card wide"><p class="eyebrow">CAMPUS PORTAL</p><h1>Create account</h1>
+<label>Register as<select id="registerRole"><option value="student">Student</option><option value="faculty">Faculty / HOD</option><option value="admin">Admin access request</option></select></label>
+<form id="registerForm" class="form-grid">
+<label>Full name<input id="fullName" required></label><label>Email<input type="email" id="email" required></label>
+<label>Password<input type="password" id="password" minlength="8" required></label>
+<div id="studentFields" class="form-grid form-span"><label>Department<input id="department" required placeholder="Computer Science"></label><label>Register number<input id="registerNumber" required></label></div>
+<div id="facultyFields" class="form-grid form-span hidden"><label>Department<input id="facultyDepartment" placeholder="Computer Science"></label><label>Staff ID<input id="staffId"></label><label>Role<select id="staffRole"><option value="faculty">Faculty</option><option value="hod">HOD</option></select></label></div>
+<div class="form-span"><button class="button full" id="registerButton" type="submit">Create student account</button><p id="message" class="form-message" aria-live="polite"></p></div>
+</form>
+<p class="muted center">Already registered? <a href="login.html">Login</a></p></main><script src="js/config.js"></script><script src="js/auth.js"></script></body></html>

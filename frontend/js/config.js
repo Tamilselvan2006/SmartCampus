@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'https://smartcampus-api-opr8.onrender.com/api';
 function getToken() { return localStorage.getItem('sc_token'); }
 function getUser() { try { return JSON.parse(localStorage.getItem('sc_user') || 'null'); } catch { return null; } }
 async function api(path, options = {}) {
